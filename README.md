@@ -1,6 +1,6 @@
 # FIFA World Cup 2026 Match Prediction Simulator
 
-A data-driven simulation of the FIFA World Cup 2026, predicting scores, standings, and match statistics for all 104 matches — group stage through the Final.
+A data-driven simulation of the FIFA World Cup 2026, predicting scores, standings, and match statistics for all 104 matches for datacamp competition— group stage through the Final.
 
 ---
 
